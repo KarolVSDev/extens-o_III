@@ -1,11 +1,11 @@
 Este repositório destina-se ao sistema DB Deinfe, projeto de extensão dos alunos do 6° Período de Ciência da Computação.
 
 Alunos:
-Ana Karoline
-Alexandre
-Anderson Oliveira
-Cleberson Luidi
-Victor Emanuel
+Ana Karoline,
+Alexandre,
+Anderson Oliveira,
+Cleberson Luidi,
+Victor Emanuel.
 
 
 
