@@ -1,3 +1,18 @@
+Este repositório destina-se ao sistema DB Deinfe, projeto de extensão dos alunos do 6° Período de Ciência da Computação.
+
+Alunos:
+Ana Karoline
+Alexandre
+Anderson Oliveira
+Cleberson Luidi
+Victor Emanuel
+
+
+
+
+
+
+
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
